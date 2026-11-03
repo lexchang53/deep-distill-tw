@@ -101,7 +101,7 @@ git push origin main
 ### 第五步：自動雲端備份至 P 磁碟 (Auto-Backup to P Drive)
 提交並推送到 GitHub 後，**必須自動調用 skills-sync** 進行本機至 P 磁碟的鏡像同步，確保多台電腦無縫銜接：
 ```powershell
-powershell -ExecutionPolicy Bypass -File "$env:USERPROFILE\.gemini\config\skills\skills-sync\sync-skills.ps1" -Mode Backup -SkillName "deep-distill-tw"
+powershell -ExecutionPolicy Bypass -File "$env:USERPROFILE\.agents\skills\skills-sync\sync-skills.ps1" -Mode Backup -SkillName "deep-distill-tw"
 ```
 *(升級流程至此全流程閉環完畢)*
 

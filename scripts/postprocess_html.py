@@ -23,7 +23,11 @@ import shutil
 import argparse
 import subprocess
 
-ZHCONVERT_PATH = r"C:\Users\<使用者名稱>\.gemini\config\skills\zhconvert\scripts\convert.py"
+# zhconvert 與本技能同在 Skills 主資料夾（scripts/ -> deep-distill-tw/ -> skills/），不寫死使用者路徑
+ZHCONVERT_PATH = os.path.join(
+    os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__)))),
+    "zhconvert", "scripts", "convert.py",
+)
 
 RESPONSIVE_SKETCH_JS = """function initSketch(){
   const wrap = document.querySelector('.napkin-sketch');
